@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#" onclick="showView('dashboard');return false;">📚 Library System</a>
+    <nav>
+      <a href="#" onclick="showView('dashboard');return false;">Dashboard</a>
+      <a href="#" onclick="showView('books');return false;">Books</a>
+      <a href="#" onclick="showView('members');return false;">Members</a>
+      <a href="#" onclick="showView('issue');return false;">Issue / Return</a>
+      <a href="#" onclick="showView('history');return false;">History</a>
+      <a href="#" onclick="showView('sql');return false;">SQL Console</a>
+    </nav>
+  </header>
+
+  <main id="app" class="container">Loading database...</main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.8.0/sql-wasm.js"></script>
+  <script src="db.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
